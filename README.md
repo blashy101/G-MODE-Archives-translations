@@ -1,3 +1,9 @@
+This fork is designed to host Nintendo Switch ports of the translations for Persona: Anomalous Tower Chronicle and Persona 3 - Aigis THE FIRST MISSION. Copy the contents of the zip to the root of your SD card. 
+
+Thanks to the original creators, all credit to them.
+
+Original Readme:
+
 # <a href="https://gmodecorp.com/gmodearchives/"><img src="https://info.gmodecorp.com/gmodearchives/img/logo_GMODEArchives2.png" alt="G-MODE Archives(+)" width="25%"></a> Translations
 This is a repository of **translation** patches for the series of ports of mobile games that have been released on **Steam** and **Nintendo Switch** by <a href="https://en.wikipedia.org/wiki/G-Mode/"><img src="https://storage.googleapis.com/studio-design-asset-files/projects/AXq17GDGW7/s-492x96_webp_f5bd0c09-d251-496a-8768-68da6c999307.webp" alt="G-MODE" width="10%"></a>.
 As of now, the patches are only for the [**Steam**](https://store.steampowered.com/developer/G-MODE) version of these games.
